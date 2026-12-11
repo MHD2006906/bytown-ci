@@ -1,0 +1,5 @@
+Q1: The package waits for the tests. If a test fails, the package does not run.
+
+Q2: Continuous Delivery needs approval. Continuous Deployment is automatic.
+
+Q3: Jenkins needs more setup. Companies use it because they have more control.
